@@ -1,0 +1,18 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+body { @apply bg-sand text-ink font-sans antialiased; }
+
+@layer components {
+  .btn { @apply inline-flex w-full items-center justify-center rounded-xl bg-ocean px-5 py-3 font-bold text-white transition hover:bg-ocean-dark focus:outline-none focus-visible:ring-4 focus-visible:ring-ocean/30 disabled:opacity-60; }
+  .btn-sunset { @apply bg-sunset hover:bg-orange-600; }
+  .input { @apply w-full rounded-xl border border-slate-300 bg-white px-4 py-3 text-base focus:border-ocean focus:outline-none focus:ring-4 focus:ring-ocean/20; }
+  .input-error { @apply border-alert focus:border-alert focus:ring-alert/20; }
+  .card { @apply rounded-xl2 bg-white shadow-card; }
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .float-plane { animation: float 6s ease-in-out infinite; }
+  @keyframes float { 50% { transform: translate(8px, -10px) rotate(3deg); } }
+}
