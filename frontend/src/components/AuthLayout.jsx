@@ -27,7 +27,7 @@ export default function AuthLayout({ title, subtitle, children, footer }) {
         </div>
         <p className="mt-12 text-center text-xs text-slate-500">
           Every road has a story. Go find yours.<br />
-          Smart Travel Companion, by (your name), (your college)
+          Smart Travel Companion, by ICEM students
         </p>
       </main>
     </div>
