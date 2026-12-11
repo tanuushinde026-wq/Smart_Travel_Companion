@@ -3,3 +3,7 @@ node_modules/
 __pycache__/
 .venv/
 dist/
+backup.sql
+users.txt
+*.sql
+~$*
